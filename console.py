@@ -1,5 +1,10 @@
 #!/usr/bin/python3
 """ Console Module """
+import utils.net
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import cmd
 import sys
 from models.base_model import BaseModel
